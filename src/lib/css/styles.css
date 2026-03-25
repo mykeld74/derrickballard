@@ -1,0 +1,12 @@
+:root {
+	color-scheme: dark;
+}
+
+body {
+	margin: 0;
+	background:
+		radial-gradient(circle at 75% 0%, #1d1916 0%, #0b0b0b 48%),
+		linear-gradient(#0b0b0b, #0b0b0b);
+	color: #f4f0ea;
+	font-family: 'Baskerville', 'Times New Roman', serif;
+}
