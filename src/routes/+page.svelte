@@ -13,21 +13,19 @@
 
 <section class="hero">
 	<div class="heroOverlay"></div>
-	<img
-		class="heroImage"
-		src="https://picsum.photos/1700/950?grayscale"
-		alt="Placeholder portrait"
-	/>
 
-	<div class="heroContent">
-		<p class="kicker">Official Website</p>
-		<h1>Derrick Ballard</h1>
-		<p class="subtitle">Bass-Baritone</p>
-		<p class="quote">
-			Derrick Ballard has established himself as a versatile singer with numerous dramatic
-			bass-baritone roles in his repertoire.
-		</p>
-		<a class="button" href={resolve('/biography')}>Read Full Bio</a>
+	<div class="heroContentWrapper">
+		<div class="heroContent">
+			<p class="kicker">Official Website</p>
+			<h1>Derrick Ballard</h1>
+			<p class="subtitle">Bass-Baritone</p>
+			<p class="quote">
+				Derrick Ballard has established himself as one of the most sought-after dramatic
+				bass-baritones of his generation with great successes in roles such as Holländer, Wotan,
+				Hans Sachs, Kaspar, Jochanaan and Scarpia.
+			</p>
+			<a class="button" href={resolve('/biography')}>Read Full Bio</a>
+		</div>
 	</div>
 </section>
 
@@ -77,38 +75,29 @@
 	.hero {
 		position: relative;
 		display: grid;
-		min-height: min(86vh, 52rem);
+		min-height: 70vh;
 		align-items: center;
 		padding: 6rem clamp(1rem, 4vw, 4rem) 4rem;
-		margin-left: calc(50% - 50vw);
-		margin-right: calc(50% - 50vw);
-		width: 100vw;
+		left: 50%;
+		margin-left: -50dvw;
+		width: 100dvw;
+		max-width: 100dvw;
 		overflow: hidden;
-	}
-
-	.heroImage {
-		position: absolute;
-		inset: 0;
-		width: 100%;
-		height: 100%;
-		object-fit: cover;
-		opacity: 0.2;
-		filter: saturate(0.5) contrast(1.15);
 	}
 
 	.heroOverlay {
 		position: absolute;
 		inset: 0;
-		background:
-			linear-gradient(
-				to right,
-				rgba(8, 8, 8, 0.95) 0%,
-				rgba(8, 8, 8, 0.7) 45%,
-				rgba(8, 8, 8, 0.3) 100%
-			),
-			linear-gradient(to bottom, rgba(8, 8, 8, 0.3) 0%, rgba(8, 8, 8, 0.9) 100%);
+		filter: saturate(0.5) contrast(1.15);
+		background: url('https://res.cloudinary.com/bigbeardeddev/image/upload/f_auto,q_auto/v1774538970/derrickballard/derrick')
+			100% 50% / cover no-repeat;
 	}
 
+	.heroContentWrapper {
+		width: 100%;
+		max-width: 1400px;
+		margin: 0 auto;
+	}
 	.heroContent {
 		position: relative;
 		z-index: 1;
