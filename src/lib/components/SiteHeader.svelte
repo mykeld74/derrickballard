@@ -2,7 +2,7 @@
 	import { resolve } from '$app/paths';
 	import { navItems } from '$lib/siteData';
 	import SiteNav from '$lib/components/SiteNav.svelte';
-	import { Logo } from '$lib';
+	import { CloudinaryImage } from '$lib';
 
 	let isMobileNavOpen = $state(false);
 	let logoScale = $state(1);
@@ -24,7 +24,9 @@
 <header class="siteHeader" style={`--headerScale:${logoScale};`}>
 	<div class="inner">
 		<a class="brand" href={resolve('/')}>
-			<div class="logoContainer"><img src={Logo} alt="Derrick Ballard" /></div>
+			<div class="logoContainer">
+				<CloudinaryImage imageName="logo" alt="Derrick Ballard" loading="eager" />
+			</div>
 		</a>
 		<button
 			class="hamburger"
@@ -159,7 +161,7 @@
 		transition: width 220ms ease;
 	}
 
-	.logoContainer img {
+	.logoContainer :global(img) {
 		display: block;
 		width: 100%;
 		height: auto;

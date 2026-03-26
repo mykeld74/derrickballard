@@ -40,3 +40,23 @@ npm run build
 You can preview the production build with `npm run preview`.
 
 > To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+
+## Cloudinary Auto Upload
+
+This project includes a watcher that automatically uploads files from an image folder to Cloudinary.
+
+1. Copy `.env.example` to `.env` and set:
+   - `CLOUDINARY_CLOUD_NAME`
+   - `CLOUDINARY_API_KEY`
+   - `CLOUDINARY_API_SECRET`
+2. Put images in `static/images` (or change `CLOUDINARY_WATCH_DIR`).
+3. Start the watcher:
+
+```sh
+pnpm cloudinary:watch
+```
+
+Behavior:
+- new files are uploaded
+- changed files are re-uploaded (overwrite)
+- deleted files are removed from Cloudinary
