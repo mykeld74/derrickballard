@@ -1,11 +1,8 @@
 export const navItems = [
 	{ label: 'Biography', href: '/biography' },
 	{ label: 'Schedule', href: '/schedule' },
-	{ label: 'News', href: '/news' },
-	{ label: 'Recordings', href: '/recordings' },
 	{ label: 'Photos', href: '/photos' },
 	{ label: 'Videos', href: '/videos' },
-	{ label: 'Press', href: '/press' },
 	{ label: 'Contact', href: '/contact' }
 ] as const;
 

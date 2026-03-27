@@ -12,16 +12,26 @@
 	<link rel="icon" href={favicon} />
 </svelte:head>
 
-<SiteHeader />
-<main class="pageShell">
-	{@render children()}
-</main>
-<SiteFooter />
+<div class="appShell">
+	<SiteHeader />
+	<main class="pageShell">
+		{@render children()}
+	</main>
+	<SiteFooter />
+</div>
 
 <style>
+	.appShell {
+		min-height: 100dvh;
+		display: flex;
+		flex-direction: column;
+	}
+
 	.pageShell {
+		flex: 1;
 		max-width: 1120px;
 		margin: 0 auto;
 		padding: 0 1.25rem;
+		width: 100%;
 	}
 </style>

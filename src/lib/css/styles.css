@@ -10,8 +10,12 @@ body {
 body {
 	margin: 0;
 	background:
-		radial-gradient(circle at 75% 0%, #1d1916 0%, #0b0b0b 48%),
-		linear-gradient(#0b0b0b, #0b0b0b);
+		radial-gradient(circle at 75% 0%, #1d1916 0%, #0b0b0b 48%), linear-gradient(#0b0b0b, #0b0b0b);
 	color: #f4f0ea;
 	font-family: 'Baskerville', 'Times New Roman', serif;
+}
+
+p {
+	font-size: clamp(1.25rem, 1.1rem + 0.35vw, 1.5rem);
+	line-height: 1.7;
 }

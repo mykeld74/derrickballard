@@ -48,6 +48,7 @@
 		"chokidar": "^5.0.0",
 		"cloudinary": "^2.9.0",
 		"dotenv": "^17.3.1",
+		"flatpickr": "^4.6.13",
 		"gsap": "^3.14.2"
 	}
 }
